@@ -12,3 +12,6 @@ I am learning GitHub step by step.
 - Understand repositories
 - Learn how to manage projects
 - Become confident using GitHub
+- 
+I will become confident in using GitHub.
+
