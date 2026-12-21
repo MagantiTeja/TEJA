@@ -1,0 +1,8 @@
+
+My name is Teja.
+
+I am learning GitHub.
+
+This is my first text file.
+
+My goal is to understand GitHub completely.
